@@ -58,6 +58,9 @@ These projects are part of my ongoing hands-on learning and professional develop
 
 ## Cybersecurity Portfolio
 
+- [SOC Analyst Investigation Labs](https://github.com/Cybertabla/soc-analyst-investigation-labs)
+- [Project 01 — Practical 01: Investigation Baseline](https://github.com/Cybertabla/soc-analyst-investigation-labs/blob/main/reports/practical-01-investigation-baseline.md)
+
 - [TryHackMe Cybersecurity Labs](https://github.com/Cybertabla/tryhackme-cyber-labs)
 
 Additional investigation reports, technical documentation, and lab evidence will be published as projects progress.
